@@ -24,22 +24,48 @@
 
 		<header class="header">
 
-			<div class="header__top">
+			<div class="container">
 
-				<div class="header__content">
-					<p class="header__date">MONDAY, DECEMBER 2</p>
-					<h1 class="header__title">My Habits</h1>
+				<div class="header__top">
+
+					<div class="header__content">
+						<p class="header__date">MONDAY, DECEMBER 2</p>
+						<h1 class="header__title">My Habits</h1>
+					</div>
+
+					<button class="header__profile" type="button" aria-label="Profile">
+						M
+					</button>
+
 				</div>
 
-				<button class="header__profile" type="button" aria-label="Profile">
-					M
-				</button>
+				</div>
 
-			</div>
+			</header>
 
-		</header>
+		<main class="main">
 
+			<section class="progress" aria-label="Daily progress">
 
+				<div class="container">
+
+					<div class="progress__info">
+						<p class="progress__text">
+							Today: <strong>5 of 8 done</strong>
+						</p>
+
+						<span class="progress__percentage">63%</span>
+					</div>
+
+					<div class="progress__bar">
+						<div class="progress__fill"></div>
+					</div>
+					
+				</div>
+
+   	 </section>
+
+		</main>
 
 		<script type="module" src="/src/js/script.js"></script>
 	</body>

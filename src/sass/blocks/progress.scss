@@ -1,0 +1,57 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.progress {
+  padding-top: 20px;
+	&__info {
+		display: flex;
+		justify-content: space-between;
+	}
+	&__text {
+		font-size: 13px;
+	}
+	&__percentage {
+		font-size: 13px;
+		color: $orange;
+		font-weight: 700;
+	}
+	&__bar {
+		margin-top: 10px;
+		height: 7px;
+		overflow: hidden;
+		border-radius: 10px;
+		background-color: $peach-light;
+	}
+	&__fill {
+		width: 63%;
+		height: 100%;
+		border-radius: inherit;
+		background-color: $orange;
+	}
+}
+
+@media screen and (min-width: 768px) {
+	.progress {
+		padding-top: 30px;
+		&__text,
+	 	&__percentage {
+			font-size: 16px;
+		}
+	}
+}
+
+@media screen and (min-width: 1200px) {
+	.progress {
+		padding-top: 40px;
+		&__text,
+	 	&__percentage {
+			font-size: 22px;
+		}
+	}
+}
+
+
+
+
+
+
+

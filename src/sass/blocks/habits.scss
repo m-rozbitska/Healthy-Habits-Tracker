@@ -1,0 +1,26 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.habits {
+  padding-top: 20px;
+	&__header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 10px 0;
+  	color: $gray-medium;
+  	font-size: 12px;
+	}
+	&__week {
+		display: grid;
+		grid-template-columns: repeat(7, 19px);
+		gap: 4px;
+		text-align: center;
+		font-size: 11px;
+	}
+	&__list {
+		display: flex;
+		flex-direction: column;
+	}
+}
+
+

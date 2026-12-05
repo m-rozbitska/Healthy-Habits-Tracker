@@ -6,16 +6,33 @@ $gray-dark: #292929;
 $white: #ffffff;
 $orange: #ff641c;
 $peach-light: #ffe4d5;
-$coral: #ff5149;
+$coral: #FF9500;
+$red: #FF3B30;
 $tangerine: #ff9b00;
-$gold: #e4b900;
-$emerald: #40bd70;
-$sky: #36b5e5;
+$gold: #E0B400;
+$emerald: #34C759;
+$sky:#32ADE6;
 $blue: #087ef5;
-$indigo: #6254d9;
-$orchid: #b64bd5;
+$dark-blue: #007AFF;
+$indigo: #5856D6;
+$orchid: #AF52DE;
 $gold-dark: #8e7300;
 $ochre: #9c821c;
+
+
+
+$habit-colors: (
+	"red": #FF3B30,
+	"sky": $sky,
+	"blue": $blue,
+	"orange": $coral,
+	"green": $emerald,
+	"yellow": $gold,
+	"purple": $orchid,
+	"blue-dark": $dark-blue,
+	"violet": $indigo
+);
+
 
 
 

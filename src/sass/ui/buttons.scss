@@ -1,0 +1,19 @@
+@use "/src/sass/base/variables.scss" as *;
+
+
+.add-button {
+  position: fixed;
+  bottom: 0px;
+  left: calc(50% + 180px - 82px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background-color: $orange;
+  color: $white;
+  font-size: 36px;
+  font-weight: 300;
+  box-shadow: 0 4px 12px rgba(255, 100, 28, 0.3);
+}

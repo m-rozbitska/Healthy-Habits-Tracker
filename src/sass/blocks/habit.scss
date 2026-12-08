@@ -50,7 +50,7 @@
   &__days {
     display: grid;
     grid-template-columns: repeat(7, 14px);
-    gap: 3px;
+    gap: 9px;
     flex-shrink: 0;
 
     @each $name, $color in $habit-colors {

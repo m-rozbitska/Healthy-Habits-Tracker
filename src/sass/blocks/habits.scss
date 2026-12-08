@@ -8,10 +8,10 @@
 			justify-content: space-between;
 			padding: 10px 0;
 			color: $gray-medium;
-			font-size: 12px;
 		}
-		&__label {
-			flex: 1;
+		&__title {
+			font-size: 14px;
+			text-transform: uppercase;
 		}
 		&__week {
 			display: grid;
@@ -24,15 +24,17 @@
 			display: flex;
 			flex-direction: column;
 		}
+		&__day {
+			border: none;
+			background-color: transparent;
+			cursor: pointer;
+		}
 }
 
 
 @media screen and (min-width: 768px) {
 	.habits {
 		padding-top: 30px;
-		&__header {
-			font-size: 14px;
-		}
 	}
 }
 
@@ -40,7 +42,11 @@
 @media screen and (min-width: 1200px) {
 	.habits {
 		padding-top: 35px;
-		&__header {
+		&__title {
+			font-size: 16px;
+		}
+		&__week {
+			gap: 8px;
 			font-size: 16px;
 		}
 	}

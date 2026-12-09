@@ -86,6 +86,10 @@ for (let i = 0; i < habits.length; i++) {
     checkbox.type = "checkbox";
     checkbox.checked = habits[i].days[j];
 
+		checkbox.addEventListener("change", function () {
+  	habits[i].days[j] = checkbox.checked;
+		});
+
     const span = document.createElement("span");
 
     day.appendChild(checkbox);

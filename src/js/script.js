@@ -64,6 +64,45 @@ const habitsList = document.getElementById("habits-list");
 
 for (let i = 0; i < habits.length; i++) {
   const habit = document.createElement("article");
+  habit.classList.add("habit");
+
+  const title = document.createElement("h3");
+  title.classList.add("habit__title");
+  title.textContent = habits[i].title;
+
+  const description = document.createElement("p");
+  description.classList.add("habit__description");
+  description.textContent = habits[i].description;
+
+  const days = document.createElement("div");
+  days.classList.add("habit__days");
+  days.classList.add(`habit__days--${habits[i].color}`);
+
+  for (let j = 0; j < habits[i].days.length; j++) {
+    const day = document.createElement("label");
+    day.classList.add("habit__day");
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = habits[i].days[j];
+
+    const span = document.createElement("span");
+
+    day.appendChild(checkbox);
+    day.appendChild(span);
+
+    days.appendChild(day);
+  }
+
+  habit.appendChild(title);
+  habit.appendChild(description);
+  habit.appendChild(days);
+
+  habitsList.appendChild(habit);
+}
+
+/* for (let i = 0; i < habits.length; i++) {
+  const habit = document.createElement("article");
 	habit.classList.add("habit");
 
 	const days = document.createElement("div");
@@ -86,12 +125,12 @@ for (let i = 0; i < habits.length; i++) {
 	habit.appendChild(days);
 
   habitsList.appendChild(habit);
-}
+} */
 
 let selectedDay = 0;
 
 
-function updateProgress() {
+/* function updateProgress() {
   let completed = 0;
 
   for (let i = 0; i < habits.length; i++) {
@@ -108,9 +147,9 @@ function updateProgress() {
   completedCount.textContent = `${completed} of ${habits.length} done`;
   progressPercentage.textContent = `${percentage}%`;
   progressFill.style.width = `${percentage}%`;
-}
+} */
 
-	for (let i = 0; i < dayButtons.length; i++) {
+/* 	for (let i = 0; i < dayButtons.length; i++) {
 		dayButtons[i].addEventListener("click", function () {
 			selectedDay = i;
 
@@ -121,17 +160,17 @@ function updateProgress() {
     dayButtons[i].classList.add("active");
 			updateProgress();
 		});
-	}
+	} */
 
-	for (let i = 0; i < habits.length; i++) {
+/* 	for (let i = 0; i < habits.length; i++) {
 		const checkboxes = habits[i].querySelectorAll("input");
 
 		for (let j = 0; j < checkboxes.length; j++) {
 			checkboxes[j].addEventListener("change", updateProgress);
 		}
-	}
+	} */
 
-updateProgress();
-
+/* updateProgress();
+ */
 
 

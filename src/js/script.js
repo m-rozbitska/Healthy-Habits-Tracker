@@ -175,7 +175,58 @@ habitForm.addEventListener("submit", function (event) {
   };
 
   habits.push(newHabit);
+
+
+	const habitIndex = habits.length - 1;
+
+	const habit = document.createElement("article");
+	habit.classList.add("habit");
+
+	const title = document.createElement("h3");
+	title.classList.add("habit__title");
+	title.textContent = habits[habitIndex].title;
+
+	const description = document.createElement("p");
+	description.classList.add("habit__description");
+	description.textContent = habits[habitIndex].description;
+
+	const days = document.createElement("div");
+	days.classList.add("habit__days");
+	days.classList.add(`habit__days--${habits[habitIndex].color}`);
+
+	for (let j = 0; j < habits[habitIndex].days.length; j++) {
+  const day = document.createElement("label");
+  day.classList.add("habit__day");
+
+  const checkbox = document.createElement("input");
+  checkbox.type = "checkbox";
+  checkbox.checked = habits[habitIndex].days[j];
+
+  checkbox.addEventListener("change", function () {
+    habits[habitIndex].days[j] = checkbox.checked;
+    updateProgress();
+  });
+
+  const span = document.createElement("span");
+
+  day.appendChild(checkbox);
+  day.appendChild(span);
+
+  days.appendChild(day);
+}
+
+habit.appendChild(title);
+habit.appendChild(description);
+habit.appendChild(days);
+
+habitsList.appendChild(habit);
+
+habitForm.reset();
+modal.style.display = "none";
+updateProgress();
+
 });
+
 
 
 

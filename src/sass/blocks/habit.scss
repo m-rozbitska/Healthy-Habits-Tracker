@@ -2,13 +2,13 @@
 @use "/src/sass/base/variables.scss" as *;
 
 .habit {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   min-height: 47px;
   gap: 8px;
   border-bottom: 1px solid $gray-light;
 	padding: 13px 0;
+	display: grid;
+  grid-template-columns: minmax(180px, 1fr) minmax(180px, 1fr) auto;
+  align-items: center;
 
   &__info {
     display: flex;
@@ -45,6 +45,8 @@
   &__description {
     color: $gray;
     font-size: 8px;
+		margin: 0;
+		text-align: center;
   }
 
   &__days {

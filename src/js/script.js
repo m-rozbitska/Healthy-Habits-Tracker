@@ -4,6 +4,7 @@ const completedCount = document.getElementById("completed-count");
 const progressPercentage = document.getElementById("progress-percentage");
 const progressFill = document.getElementById("progress-fill");
 
+
 const dayButtons = document.querySelectorAll(".habits__day");
 
 const habits = [

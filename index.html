@@ -544,6 +544,46 @@
     +
 		</button>
 
+
+		<div class="modal" id="habit-modal">
+			<div class="modal__content">
+				<h2 class="modal__title">Add New Habit</h2>
+
+				<form class="modal__form" id="habit-form">
+					<label class="modal__label" for="habit-title">
+						Habit name
+					</label>
+					<input
+						class="modal__input"
+						type="text"
+						id="habit-title"
+						placeholder="Enter habit name"
+						required
+					/>
+
+					<label class="modal__label" for="habit-description">
+						Habit Description
+					</label>
+					<input
+						class="modal__input"
+						type="text"
+						id="habit-description"
+						placeholder="Enter description"
+					/>
+
+					<div class="modal__actions">
+						<button class="modal__cancel" type="button" id="close-modal">
+							Cancel
+						</button>
+						<button class="modal__submit" type="submit">
+							Add Habit
+						</button>
+					</div>
+				</form>
+			</div>
+		</div>
+
+
 		<section class="navigation">
 			<div class="container">
 				<nav class="navigation__wrapper" aria-label="Main navigation">

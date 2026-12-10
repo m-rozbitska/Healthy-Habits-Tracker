@@ -7,6 +7,22 @@ const progressFill = document.getElementById("progress-fill");
 
 const dayButtons = document.querySelectorAll(".habits__day");
 
+const addButton = document.querySelector(".add-button");
+const modal = document.getElementById("habit-modal");
+const closeModal = document.getElementById("close-modal");
+
+const habitForm = document.getElementById("habit-form");
+const habitTitle = document.getElementById("habit-title");
+const habitDescription = document.getElementById("habit-description");
+
+addButton.addEventListener("click", function () {
+  modal.style.display = "flex";
+});
+
+closeModal.addEventListener("click", function () {
+  modal.style.display = "none";
+});
+
 const habits = [
   {
     title: "Drink Water",
@@ -140,4 +156,26 @@ for (let i = 0; i < dayButtons.length; i++) {
 dayButtons[selectedDay].classList.add("active");
 
 updateProgress();
+
+habitForm.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const titleValue = habitTitle.value.trim();
+  const descriptionValue = habitDescription.value.trim();
+
+  if (titleValue === "") {
+    return;
+  }
+
+  const newHabit = {
+    title: titleValue,
+    description: descriptionValue,
+    color: "red",
+    days: [false, false, false, false, false, false, false],
+  };
+
+  habits.push(newHabit);
+});
+
+
 

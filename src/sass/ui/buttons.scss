@@ -1,5 +1,9 @@
 @use "/src/sass/base/variables.scss" as *;
 
+button {
+  cursor: pointer;
+}
+
 
 .add-button {
   cursor: pointer;
